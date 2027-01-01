@@ -167,7 +167,7 @@ zones across Paris + Hauts-de-Seine + Seine-Saint-Denis + Val-de-Marne).
 
 | Script | Output | Source |
 |---|---|---|
-| `01_iris_contours.py` | `iris_mgp.geojson` | data.iledefrance.fr — IGN & INSEE, IRIS 2024 edition, filtered to depts 75/92/93/94 |
+| `01_iris_contours.py` | `iris_mgp.geojson` | data.iledefrance.fr — IGN & INSEE, filtered to depts 75/92/93/94, 2024 IRIS codes |
 | `02_icu_sat4bdnb.py` | `icu_iris.geojson` | data.gouv.fr / CSTB — Sat4BDNB urban heat island indicators |
 | `03_cool_spots_facilities.py` | `cool_spots_facilities_iris.geojson` | INSEE BPE (reused from script 06), pools/museums/libraries (F101/F305/F307) — re-sourced from `opendata.paris.fr` in Phase 5 for MGP-wide uniformity |
 | `04_cool_spots_green_areas.py` | `cool_spots_green_iris.geojson` | data.iledefrance.fr — open/publicly-accessible green & wooded space, region-wide — re-sourced from `opendata.paris.fr` in Phase 5 |
@@ -777,7 +777,7 @@ September 2026, not assumed:
 
 | Source | Publisher | Used for | License |
 |---|---|---|---|
-| IRIS contours 2024 (data.iledefrance.fr) | IGN & INSEE | Neighborhood boundaries | Licence Ouverte 2.0 |
+| IRIS contours (data.iledefrance.fr) | IGN & INSEE | Neighborhood boundaries | Licence Ouverte 2.0 |
 | BPE 2025, Filosofi 2021, Recensement 2022 (population, housing) | INSEE | Services, cool facilities, route destinations, income, population, secondary residences, overcrowding | Licence Ouverte 2.0 — "Source : Insee" |
 | [France Services sites](https://www.data.gouv.fr/datasets/liste-des-structures-labellisees-france-services) (licence checked on the publisher's data.gouv.fr page, 3 October 2026) | ANCT | Route destinations | Licence Ouverte 2.0 |
 | [Directory of public administration](https://www.data.gouv.fr/datasets/service-public-gouv-fr-annuaire-de-ladministration-base-de-donnees-locales), CAF and CPAM offices (licence checked on the publisher's data.gouv.fr page, 3 October 2026) | DILA, published under Premier ministre (service-public.gouv.fr) | Route destinations | Licence Ouverte (version 1.0) |
